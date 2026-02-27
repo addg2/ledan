@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="شركة لدن - شركة متخصصة في البرمجة، تصميم المواقع، التطبيقات، التسويق الرقمي، التصميم، كتابة المحتوى والتصوير الفوتوغرافي">
+    <meta name="keywords" content="لدن, برمجة, تصميم مواقع, تطبيقات, تسويق رقمي, تصميم جرافيك, كتابة محتوى, تصوير فوتوغرافي">
+    <meta name="author" content="Ladan Company">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Arabic">
+    <meta name="theme-color" content="#6366f1">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ladan.com/">
+    <meta property="og:title" content="لدن - Ladan | شركة الحلول الرقمية المتكاملة">
+    <meta property="og:description" content="شركة متخصصة في البرمجة، تصميم المواقع، التطبيقات، التسويق الرقمي، التصميم، كتابة المحتوى والتصوير الفوتوغرافي">
+    <meta property="og:image" content="https://www.ladan.com/og-image.jpg">
+    <meta property="og:locale" content="ar_SA">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.ladan.com/">
+    <meta name="twitter:title" content="لدن - Ladan | شركة الحلول الرقمية المتكاملة">
+    <meta name="twitter:description" content="شركة متخصصة في البرمجة، تصميم المواقع، التطبيقات، التسويق الرقمي، التصميم، كتابة المحتوى والتصوير الفوتوغرافي">
+    <meta name="twitter:image" content="https://www.ladan.com/twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://via.placeholder.com/32x32/6366f1/ffffff?text=L">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://via.placeholder.com/180x180/6366f1/ffffff?text=L">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <title>لدن - Ladan | شركة الحلول الرقمية المتكاملة</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-gem"></i>
+                    <span class="logo-text">لدن</span>
+                    <span class="logo-text-en">Ladan</span>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#services" class="nav-link">خدماتنا</a></li>
+                    <li><a href="#about" class="nav-link">من نحن</a></li>
+                    <li><a href="#why-us" class="nav-link">لماذا نحن</a></li>
+                    <li><a href="#portfolio" class="nav-link">أعمالنا</a></li>
+                    <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                    <li><button class="lang-switch" id="langSwitch">EN</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text" data-aos="fade-up">
+                    <h1 class="hero-title">
+                        <span class="hero-title-main">نبدع حلولاً رقمية</span>
+                        <span class="hero-title-sub">تصنع الفارق</span>
+                    </h1>
+                    <p class="hero-description">
+                        شركة لدن - شريكك الموثوق في رحلة التحول الرقمي. نقدم حلولاً متكاملة في البرمجة، التصميم، التسويق، والمحتوى الإبداعي
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">استكشف خدماتنا</a>
+                        <a href="#contact" class="btn btn-outline">تواصل معنا</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <a href="#services" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">خدماتنا</span>
+                <h2 class="section-title">حلول رقمية متكاملة</h2>
+                <p class="section-description">نقدم مجموعة شاملة من الخدمات الرقمية لتحويل أفكارك إلى واقع ملموس</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1: Programming -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">البرمجة وتطوير البرمجيات</h3>
+                    <p class="service-description">تطوير برمجيات مخصصة وحلول تقنية متقدمة تلبي احتياجات عملك بكفاءة عالية</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تطوير أنظمة مخصصة</li>
+                        <li><i class="fas fa-check"></i> برمجة API متقدمة</li>
+                        <li><i class="fas fa-check"></i> حلول قواعد البيانات</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 2: Web Design -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="service-title">تصميم المواقع الإلكترونية</h3>
+                    <p class="service-description">تصميم مواقع احترافية وعصرية تجذب العملاء وتعزز تواجدك الرقمي</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تصميم متجاوب</li>
+                        <li><i class="fas fa-check"></i> واجهات مستخدم حديثة</li>
+                        <li><i class="fas fa-check"></i> تحسين محركات البحث</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 3: Mobile Apps -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">تطوير تطبيقات الجوال</h3>
+                    <p class="service-description">تطبيقات جوال مبتكرة لنظامي iOS و Android بأداء ممتاز وتجربة مستخدم سلسة</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تطبيقات iOS و Android</li>
+                        <li><i class="fas fa-check"></i> تصميم UI/UX متميز</li>
+                        <li><i class="fas fa-check"></i> صيانة ودعم مستمر</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 4: Digital Marketing -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">التسويق الرقمي والإلكتروني</h3>
+                    <p class="service-description">استراتيجيات تسويقية مدروسة تساعدك على الوصول لجمهورك المستهدف وزيادة مبيعاتك</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> إدارة حملات إعلانية</li>
+                        <li><i class="fas fa-check"></i> تسويق عبر مواقع التواصل</li>
+                        <li><i class="fas fa-check"></i> تحليل وقياس الأداء</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 5: Graphic Design -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">التصميم الجرافيكي والهوية البصرية</h3>
+                    <p class="service-description">تصاميم إبداعية وهويات بصرية مميزة تعكس قيمة علامتك التجارية</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تصميم الشعارات</li>
+                        <li><i class="fas fa-check"></i> الهوية البصرية المتكاملة</li>
+                        <li><i class="fas fa-check"></i> مواد تسويقية إبداعية</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 6: Content Writing -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3 class="service-title">كتابة المحتوى الإبداعي</h3>
+                    <p class="service-description">محتوى احترافي ومؤثر يحكي قصة علامتك التجارية ويجذب جمهورك</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> محتوى تسويقي</li>
+                        <li><i class="fas fa-check"></i> مقالات وتدوينات</li>
+                        <li><i class="fas fa-check"></i> كتابة نصوص إعلانية</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 7: Photography -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h3 class="service-title">التصوير الفوتوغرافي الاحترافي</h3>
+                    <p class="service-description">تصوير احترافي يبرز جمال منتجاتك وخدماتك بأسلوب فني متميز</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تصوير المنتجات</li>
+                        <li><i class="fas fa-check"></i> تصوير الفعاليات</li>
+                        <li><i class="fas fa-check"></i> معالجة وتحرير احترافي</li>
+                    </ul>
+                    <a href="#contact" class="service-link">اطلب الخدمة <i class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-left">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="فريق لدن">
+                        <div class="about-badge">
+                            <span class="badge-number">5+</span>
+                            <span class="badge-text">سنوات خبرة</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content" data-aos="fade-right">
+                    <span class="section-tag">من نحن</span>
+                    <h2 class="section-title">شركة لدن للحلول الرقمية</h2>
+                    <p class="about-text">
+                        نحن شركة رائدة في مجال الحلول الرقمية المتكاملة، نجمع بين الخبرة والإبداع لتقديم أفضل الخدمات في عالم التقنية والتصميم. فريقنا المتخصص يعمل بشغف لتحويل رؤيتك إلى واقع ملموس.
+                    </p>
+                    <p class="about-text">
+                        نؤمن بأن النجاح الحقيقي يكمن في تقديم قيمة حقيقية لعملائنا، لذلك نحرص على فهم احتياجاتك بعمق وتقديم حلول مبتكرة تتجاوز توقعاتك.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <div class="stat-content">
+                                <span class="stat-number">200+</span>
+                                <span class="stat-label">مشروع منجز</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <div class="stat-content">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">عميل راضٍ</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-award"></i>
+                            <div class="stat-content">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">جائزة وتكريم</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">لماذا نحن</span>
+                <h2 class="section-title">ما يميزنا عن الآخرين</h2>
+                <p class="section-description">نجمع بين الخبرة والابتكار لتقديم خدمات استثنائية</p>
+            </div>
+            
+            <div class="why-us-grid">
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>سرعة في التنفيذ</h3>
+                    <p>نلتزم بمواعيد التسليم ونعمل بكفاءة عالية لإنجاز مشاريعك في الوقت المحدد</p>
+                </div>
+                
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>حلول مبتكرة</h3>
+                    <p>نقدم أفكاراً إبداعية وحلولاً مبتكرة تواكب أحدث التوجهات العالمية</p>
+                </div>
+                
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="why-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>جودة عالمية</h3>
+                    <p>نعمل وفق معايير عالمية لضمان تقديم أعلى مستويات الجودة والاحترافية</p>
+                </div>
+                
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>شراكة حقيقية</h3>
+                    <p>نؤمن ببناء علاقات طويلة الأمد مع عملائنا ونعتبرهم شركاء في النجاح</p>
+                </div>
+                
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>دعم متواصل</h3>
+                    <p>فريق دعم فني متاح على مدار الساعة لمساعدتك وحل أي استفسار</p>
+                </div>
+                
+                <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="why-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>نقدم أفضل الأسعار مع الحفاظ على الجودة العالية لخدماتنا</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">أعمالنا</span>
+                <h2 class="section-title">مشاريع ملهمة أنجزناها</h2>
+                <p class="section-description">نفخر بما حققناه لعملائنا من نجاحات</p>
+            </div>
+            
+            <div class="portfolio-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="web">مواقع إلكترونية</button>
+                <button class="filter-btn" data-filter="app">تطبيقات</button>
+                <button class="filter-btn" data-filter="design">تصميم</button>
+                <button class="filter-btn" data-filter="marketing">تسويق</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="مشروع 1">
+                        <div class="portfolio-overlay">
+                            <h3>منصة تجارة إلكترونية</h3>
+                            <p>تطوير وتصميم متجر إلكتروني متكامل</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="app" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80" alt="مشروع 2">
+                        <div class="portfolio-overlay">
+                            <h3>تطبيق توصيل الطلبات</h3>
+                            <p>تطبيق جوال لخدمة التوصيل السريع</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="مشروع 3">
+                        <div class="portfolio-overlay">
+                            <h3>هوية بصرية متكاملة</h3>
+                            <p>تصميم هوية بصرية لشركة ناشئة</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="marketing" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=600&q=80" alt="مشروع 4">
+                        <div class="portfolio-overlay">
+                            <h3>حملة تسويقية رقمية</h3>
+                            <p>إدارة حملة إعلانية ناجحة</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&q=80" alt="مشروع 5">
+                        <div class="portfolio-overlay">
+                            <h3>موقع شركة استشارية</h3>
+                            <p>تصميم موقع احترافي وعصري</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="app" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="مشروع 6">
+                        <div class="portfolio-overlay">
+                            <h3>تطبيق إدارة المهام</h3>
+                            <p>تطبيق لإدارة المشاريع والمهام</p>
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">تواصل معنا</span>
+                <h2 class="section-title">لنبدأ مشروعك القادم</h2>
+                <p class="section-description">نحن متحمسون لسماع أفكارك ومساعدتك في تحقيقها</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-left">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>العنوان</h3>
+                            <p>الرياض، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>الهاتف</h3>
+                            <p dir="ltr">+966 50 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@ladan.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>أوقات العمل</h3>
+                            <p>السبت - الخميس: 9:00 ص - 6:00 م</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm" data-aos="fade-right">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="الاسم الكامل" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" required>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="رقم الهاتف" required>
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">اختر الخدمة المطلوبة</option>
+                            <option value="programming">البرمجة وتطوير البرمجيات</option>
+                            <option value="web-design">تصميم المواقع الإلكترونية</option>
+                            <option value="app-development">تطوير تطبيقات الجوال</option>
+                            <option value="digital-marketing">التسويق الرقمي</option>
+                            <option value="graphic-design">التصميم الجرافيكي</option>
+                            <option value="content-writing">كتابة المحتوى</option>
+                            <option value="photography">التصوير الفوتوغرافي</option>
+                        </select>
+                        <i class="fas fa-list"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="رسالتك" required></textarea>
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>إرسال الرسالة</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-gem"></i>
+                        <span>لدن</span>
+                    </div>
+                    <p class="footer-description">
+                        شركة رائدة في تقديم الحلول الرقمية المتكاملة، نجمع بين الإبداع والتقنية لتحقيق رؤيتك الرقمية.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#portfolio">أعمالنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">البرمجة</a></li>
+                        <li><a href="#services">تصميم المواقع</a></li>
+                        <li><a href="#services">التطبيقات</a></li>
+                        <li><a href="#services">التسويق الرقمي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt" عمان ></i></li>
+                        <li><i class="fas fa-phone"></i> <span dir="ltr">+966 50 123 4567</span></li>
+                        <li><i class="fas fa-envelope"></i> info@ladan.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 <strong>لدن - Ladan</strong>. جميع الحقوق محفوظة</p>
+                <div class="footer-bottom-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">الشروط والأحكام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
